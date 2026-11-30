@@ -42,6 +42,9 @@ body{
     font-size: 17px;
     text-decoration: none;
  }
+ .side-menu-items a:hover{
+    color: var(--blue-color);
+ }
 
 .brand-name-paragraph{
     color: var(--blue-color);
@@ -66,7 +69,11 @@ body{
     margin: 25px;
 }
 
+
+
 /* END OF SIDEBAR*/
+
+/*MAIN BODY*/
 
 .main-body{
     padding-left: 300px;
@@ -106,6 +113,43 @@ body{
     color: var(--white-color);
     font-size: 20px;
 }
+.social-media-icons a:hover{
+    color: var(--blue-color);
+}
+
+.view{
+    color: var(--white-color);
+    margin-top: 30px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+}
+.view:hover{
+    background-color: var(--orange-colour);
+    color: var(--light-blue-color);
+}
+
+.hire-portfolio{
+    color: var(--blue-color);
+    margin-top: 30px;
+    margin-left: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.hire-portfolio:hover{
+    background-color: var(--blue-color);
+    color: var(--light-blue-color);
+}
+
+.home-text{
+    letter-spacing: normal;
+    line-height: 30px;
+}
+
+/*END OF MAIN BODY*/
 
 /*FOOTER SYLES*/
 .footer-paragraph{
@@ -165,17 +209,28 @@ body{
    color: var(--blue-color);
    padding-left: 30px;
    padding-right: 30px;
-   padding-top: 15px;
-   padding-bottom: 15px;
+   padding-bottom: 10px;
+   padding-top: 10px;
+   margin-left: 15px;
 }
 
 .download-cv:hover{
     background-color: var(--blue-color);
     color: var(--dark-blue-color);
-    padding-bottom: 15px;
     padding-left: 30px;
     padding-right: 30px;
-    padding-top: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 15px;
+}
+
+.hire{
+    background-color: var(--orange-colour);
+    color: var(--white-color);
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
 }
 
 /* END OF ABOUT PAGE*/
@@ -186,6 +241,11 @@ body{
 }
 .card-btn{
     color: var(--cyan-color);
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-right: 15px;
+    margin: 5px;
 }
 
 .card-btn:hover{
@@ -194,8 +254,65 @@ body{
     color: var(--blue-color);
 }
 
-.demo{
+.demo , .code{
     color: var(--cyan-color);
+
 }
+
+.demo-and-code-link{
+    padding-top: 13px;
+}
+
+.demo-and-code-link a{
+    text-decoration: none;
+}
+
+.code:hover{
+    color: var(--orange-colour);
+}
+.demo:hover{
+    color: var(--orange-colour);
+}
+
+.my-work-text{
+    text-transform: uppercase;
+    color: var(--cyan-color);
+    letter-spacing: 3px;
+}
+
+.port-text{
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--white-color);
+}
+
+.portfolio-text{
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--orange-colour);
+}
+
+.row{
+    display: flex;
+}
+/*END OF PORTFOLIO PAGE*/
+
+/*CONTACT PAGE*/
+
+.lets-talk-h5{
+    color: var(--cyan-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.get-in-touch-p1{
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.touch{
+    color: var(--orange-colour);
+}
+
 
 
