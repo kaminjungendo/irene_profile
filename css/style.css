@@ -303,6 +303,8 @@ body{
     color: var(--cyan-color);
     text-transform: uppercase;
     letter-spacing: 3px;
+    font-weight: lighter;
+    font-size: 20px;
 }
 
 .get-in-touch-p1{
@@ -314,5 +316,34 @@ body{
     color: var(--orange-colour);
 }
 
+.contact-p1{
+    line-height: 30px;
+}
+/*END OF CONTACT PAGE*/
+
+/*SERVICES PAGE*/
+
+.my-services-text{
+    color: var(--white-color);
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.service-p1{
+    color: var(--orange-colour);
+    font-weight: bold;
+}
+
+.what-i-offer-paragraph{
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--cyan-color);
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.my-services-p2{
+    line-height: 30px;
+}
 
 
